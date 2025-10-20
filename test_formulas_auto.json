@@ -1,0 +1,21 @@
+{
+  "name": "Test Sheet",
+  "rows": 10,
+  "cols": 10,
+  "cells": {
+    "0,0": {"value": {"Number": 10.0}},
+    "1,0": {"value": {"Number": 20.0}},
+    "2,0": {"value": {"Number": 30.0}},
+    "3,0": {"value": {"Number": 40.0}},
+    "4,0": {"value": {"Number": 50.0}},
+    "5,0": {"value": {"Formula": ["=SUM(A1:A5)", 150.0]}},
+    "6,0": {"value": {"Formula": ["=AVG(A1:A5)", 30.0]}},
+    "7,0": {"value": {"Formula": ["=COUNT(A1:A5)", 5.0]}},
+    "8,0": {"value": {"Formula": ["=MAX(A1:A5)", 50.0]}},
+    "9,0": {"value": {"Formula": ["=MIN(A1:A5)", 10.0]}},
+    "0,1": {"value": {"Number": 5.0}},
+    "1,1": {"value": {"Formula": ["=A1+B1", 15.0]}},
+    "2,1": {"value": {"Formula": ["=A1*2", 20.0]}},
+    "3,1": {"value": {"Formula": ["=A3/2", 15.0]}}
+  }
+}
